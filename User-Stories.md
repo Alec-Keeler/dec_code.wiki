@@ -24,7 +24,9 @@ Acceptance Criteria:
   * so that I can make changes to my posts as desired
 
 Acceptance Criteria
-  
+  * There should be an edit button on each post to take me to an edit form for the post
+  * When submitted, an edited post should change without refreshing the page
+  * Form should be pre-filled with current post content
 
 ### Delete
 * As a logged in user, I can delete my own posts
