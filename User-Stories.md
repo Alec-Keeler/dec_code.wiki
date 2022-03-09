@@ -24,13 +24,20 @@ Acceptance Criteria:
   * so that I can make changes to my posts as desired
 
 Acceptance Criteria
-  * There should be an edit button on each post to take me to an edit form for the post
+  * There should be an edit button on each post (that the logged in user owns) to display an edit form for the post
   * When submitted, an edited post should change without refreshing the page
   * Form should be pre-filled with current post content
+  * Image link field should be optional
+  * Error handling (display errors to user)
+    * Post must have at least one character
+  
 
 ### Delete
 * As a logged in user, I can delete my own posts
   * so that I can remove my own content if I decide I'd like to
 
 Acceptance Criteria:
-  
+  * Posts submitted by the logged in user should display a delete button
+  * Confirm that user wants to delete
+  * Deleted posts should be removed from list without causing a refresh
+  * If a user attempts to delete a post that doesn't exist, display an error message to the user
